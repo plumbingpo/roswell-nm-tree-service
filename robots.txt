@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://roswelltreeguys.com/sitemap.xml
